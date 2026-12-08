@@ -31,9 +31,9 @@
 		<dc:title id="title">Nightmare Abbey</dc:title>
 		<meta property="file-as" refines="#title">Nightmare Abbey</meta>
 		<dc:subject id="subject-1">Humorous stories</dc:subject>
-		<dc:subject id="subject-2">Gothic fiction (Literary genre)</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85062975</meta>
+		<dc:subject id="subject-2">Gothic fiction (Literary genre)</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008020084</meta>
 		<meta property="schema:genre">Fiction</meta>
